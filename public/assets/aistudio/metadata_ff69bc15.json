@@ -1,0 +1,6 @@
+{
+  "name": "Arquitetura em Círculo — Cloudflare Pages, Functions & D1",
+  "description": "Documentação visual interativa em formato circular descrevendo o fluxo GitHub, Cloudflare Pages, Pages Functions (/api/*), Cloudflare D1 e ambiente local server.ts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
